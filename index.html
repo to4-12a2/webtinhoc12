@@ -1,0 +1,1245 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIKEY</title>
+
+    <!--day la link cdn-->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <!--link css tren may-->    
+
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+<div id="added-msg" class="added-msg"></div>
+<div id="notify" class="notify hidden"></div>
+
+
+<header>
+    
+    <input type="checkbox" name="" id="toggler">
+    <label for="toggler" class="fas fa-bars"></label>
+    
+    <div>
+        <a href="#" class="logo"><span><b>MIKEY</b></span></a>
+
+    </div>
+
+    <nav class="navbar">
+        <a href="#home">Trang chủ</a>
+        <a href="#hot-products">Sản phẩm "hót hòn họt"</a>
+        <a href="#angi">Ăn gì hôm nay???</a>
+        <a href="#reviews">Đánh giá "trung thực"</a>
+    </nav>
+
+    <div class="icons">
+        <a id="cart-icon" onclick="openCart()" class="fas fa-shopping-cart">
+        </a>
+    </div>
+    
+
+</header>
+
+
+<section id="home" class="home">
+    <div class="content">
+<h3>CÁC BẠN BIẾT THẾ NÀO LÀ VỪA CAY VỪA NGON KHÔNG??? </h3>
+<span>Còn chần chừ gì nữa mà không thử ngay tại MIKEY!!</span>
+</div>
+</section>
+
+<!-- SẢN PHẨM "HÓT HÒN HỌT" -->
+<section id="hot-products" class="hot-products-section">
+
+    <div class="hot-products-navbar">
+        <span>Sản phẩm "hót hòn họt"</span>
+    </div>
+
+    <div class="hot-products-grid">
+
+        <div class="hot-item hot-item-click" data-type="mi" data-name="MÌ BÒ MỸ MĨ MĨ NHÂN">
+            <img src="MIBO.png">
+            <div class="mi-name-box">
+                <h3 class="mi-title">MÌ BÒ MỸ MĨ MĨ NHÂN</h3>
+                <p class="mi-desc">Mì bò Mỹ</p>
+                <p class="mi-price">52.000VNĐ</p>
+            </div>
+        </div>
+
+        <div class="hot-item hot-item-click" data-type="mi" data-name="MÌ SINH VẬT BIỂN">
+            <img src="MIHAISAN.png">
+            <div class="mi-name-box">
+                <h3 class="mi-title">MÌ SINH VẬT BIỂN</h3>
+                <p class="mi-desc">Mì hải sản</p>
+                <p class="mi-price">55.000VNĐ</p>
+            </div>
+        </div>
+
+        <div class="hot-item hot-item-click" data-type="nuoc" data-name="TRÀ ĐÀO TIÊN">
+            <img src="tradao(2).png">
+            <div class="nuoc-name-box">
+                <h3 class="nuoc-title">TRÀ ĐÀO TIÊN</h3>
+                <p class="nuoc-desc">Trà đào</p>
+                <p class="nuoc-price">28.000VNĐ</p>
+            </div>
+        </div>
+
+        <div class="hot-item hot-item-click" data-type="nuoc" data-name="TRÀ ỔI MÀU HƯỜNG">
+            <img src="traoihong(2).png">
+            <div class="nuoc-name-box">
+                <h3 class="nuoc-title">TRÀ ỔI MÀU HƯỜNG</h3>
+                <p class="nuoc-desc">Trà ổi hồng</p>
+                <p class="nuoc-price">28.000VNĐ</p>
+            </div>
+        </div>
+
+        <div class="hot-item hot-item-click" data-type="banh" data-name="BÁNH HO-TTEOK SIU SIU SIU NGỌT">
+            <img src="BANHHO-TTEOK.png">
+            <div class="banh-name-box">
+                <h3 class="banh-title">BÁNH HO-TTEOK SIU SIU SIU NGỌT</h3>
+                <p class="banh-desc">Bánh Ho-tteok</p>
+                <p class="banh-price">55.000VNĐ</p>
+            </div>
+        </div>
+
+        <div class="hot-item hot-item-click" data-type="banh" data-name="BẠCH TUỘC HÌNH CẦU">
+            <img src="TAKOYAKI.png">
+            <div class="banh-name-box">
+                <h3 class="banh-title">BẠCH TUỘC HÌNH CẦU</h3>
+                <p class="banh-desc">Bánh takoyaki</p>
+                <p class="banh-price">50.000VNĐ</p>
+            </div>
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- PHẦN ĂN GÌ HÔM NAY -->
+<section id="angi" class="angi-section">
+
+    <h2 class="angi-title">Ăn gì hôm nay???</h2>
+
+    <div class="choose-box">
+        
+        <a href="#mi" class="choose-item">
+            <img src="mi.png">
+            <p>MÌ</p>
+        </a>
+
+        <a href="#banh" class="choose-item">
+            <img src="banh.png">
+            <p>BÁNH</p>
+        </a>
+
+        <a href="#nuoc" class="choose-item">
+            <img src="nuoc.png">
+            <p>NƯỚC</p>
+        </a>
+
+    </div>
+
+</section>
+
+<!-- PHẦN MÌ -->
+<section id="mi" class="mi-section">
+
+    <div class="mi-navbar">
+        <span>Mì cay <span class="highlight">– Mê ngay từ đầu</span></span>
+    </div>
+
+    <div class="mi-list">
+
+        <!-- 1 item -->
+        <div class="mi-item">
+            <img src="MIBAONGU.png">
+            <div class="mi-name-box">
+                <h3 class="mi-title">MÌ BÀO TIỀN</h3>
+                <p class="mi-desc">Mì bào ngư</p>
+                <p class="mi-price">129.000VNĐ</p>
+            </div>
+        </div>
+
+        <div class="mi-item">
+            <img src="MIBO.png">
+             <div class="mi-name-box">
+                <h3 class="mi-title">MÌ A2</h3>
+                <p class="mi-desc">Mì bò</p>
+                <p class="mi-price">52.000VNĐ</p>
+            </div>
+        </div>
+
+        <div class="mi-item">
+            <img src="MIBOMY.png">
+            <div class="mi-name-box">
+                <h3 class="mi-title">MÌ BÒ MỸ MĨ MĨ NHÂN</h3>
+                <p class="mi-desc">Mì bò Mỹ</p>
+                <p class="mi-price">55.000VNĐ</p>
+            </div>
+        </div>
+
+        <div class="mi-item">
+            <img src="MICa.png">
+            <div class="mi-name-box">
+                <h3 class="mi-title">MÌ CÁ VOI</h3>
+                <p class="mi-desc">Mì cá</p>
+                <p class="mi-price">50.000VNĐ</p>
+            </div>
+        </div>
+
+        <div class="mi-item">
+            <img src="MIDUIGA.png">
+            <div class="mi-name-box">
+                <h3 class="mi-title">MÌ ĐÙI KHỦNG LONG THỜI HIỆN ĐẠI</h3>
+                <p class="mi-desc">Mì đùi gà</p>
+                <p class="mi-price">52.000VNĐ</p>
+            </div>
+        </div>
+
+        <div class="mi-item">
+            <img src="MISUONSUN.png">
+            <div class="mi-name-box">
+                <h3 class="mi-title">MÌ SƯỜN "NON"</h3>
+                <p class="mi-desc">Mì sườn sụn</p>
+                <p class="mi-price">52.000VNĐ</p>
+            </div>
+        </div>
+
+        <div class="mi-item">
+            <img src="MITHAPCAM.png">
+            <div class="mi-name-box">
+                <h3 class="mi-title">MÌ "ĂN GÌ CŨNG ĐƯỢC"</h3>
+                <p class="mi-desc">Mì thập cẩm</p>
+                <p class="mi-price">69.000VNĐ</p>
+            </div>
+        </div>
+
+        <div class="mi-item">
+            <img src="MIXUCXICHCAVIEN.png">
+            <div class="mi-name-box">
+                <h3 class="mi-title">MÌ BÂN XIỂN</h3>
+                <p class="mi-desc">Mì xúc xích cá viên</p>
+                <p class="mi-price">42.000VNĐ</p>
+            </div>
+        </div>
+
+        <div class="mi-item">
+            <img src="MIHAISAN.png">
+            <div class="mi-name-box">
+                <h3 class="mi-title">MÌ SINH VẬT BIỂN</h3>
+                <p class="mi-desc">Mì hải sản</p>
+                <p class="mi-price">55.000VNĐ</p>
+            </div>  
+        </div>  
+
+    </div>
+
+</section>
+
+<!-- PHẦN BÁNH -->
+<section id="banh" class="banh-section">
+
+    <div class="banh-navbar">
+        <span>Bánh để ăn <span class="highlight">– Thương để nhớ</span></span>
+    </div>
+
+    <div class="banh-grid">
+
+        <div class="banh-item">
+            <img src="BANHHO-TTEOK.png">
+            <div class="banh-name-box">
+                <h3 class="banh-title">BÁNH HO-TTEOK SIU SIU SIU NGỌT</h3>
+                <p class="banh-desc">Bánh Ho-tteok</p>
+                <p class="banh-price">55.000VNĐ</p>
+            </div>
+        </div>
+
+        <div class="banh-item">
+            <img src="BANHKIMBAP.png">
+            <div class="banh-name-box">
+                <h3 class="banh-title">CƠM MIX TOPPING CUỘN</h3>
+                <p class="banh-desc">Kimbap</p>
+                <p class="banh-price">40.000VNĐ</p>
+            </div>
+        </div>
+
+        <div class="banh-item">
+            <img src="BANHKIMBAPCHIEN.png">
+            <div class="banh-name-box">
+                <h3 class="banh-title">KIMBAP XỐI MỠ</h3>
+                <p class="banh-desc">Kimbap chiên</p>
+                <p class="banh-price">50.000VNĐ</p>
+            </div>
+        </div>
+
+        <div class="banh-item">
+            <img src="BANHNONHANQUOC.png">
+            <div class="banh-name-box">
+                <h3 class="banh-title">BÁNH ĐỘI ĐẦU HÀN QUỐC</h3>
+                <p class="banh-desc">Bánh nón Hàn Quốc</p>
+                <p class="banh-price">35.000VNĐ</p>
+            </div>
+        </div>
+
+        <div class="banh-item">
+            <img src="BANHOKONOMIYAKI.png">
+            <div class="banh-name-box">
+                <h3 class="banh-title">BÁNH DẸT DẸT MỎNG MỎNG</h3>
+                <p class="banh-desc">Bánh Okonomiyaki</p>
+                <p class="banh-price">45.000VNĐ</p>
+            </div>
+        </div>
+
+        <div class="banh-item">
+            <img src="BANHQUACAUVANG.png">
+            <div class="banh-name-box">
+                <h3 class="banh-title">BÁNH QUẢ BÓNG VÀNG</h3>
+                <p class="banh-desc">Bánh quả cầu vàng</p>
+                <p class="banh-price">35.000VNĐ</p>
+            </div>
+        </div>
+
+        <div class="banh-item">
+            <img src="BANHXEPLACPHOMAI.png">
+            <div class="banh-name-box">
+                <h3 class="banh-title">BÁNH XẾP LẮC TÚI BỤI</h3>  
+                <p class="banh-desc">Bánh xếp lắc phô mai</p>
+                <p class="banh-price">35.000VNĐ</p>
+            </div>
+        </div>
+
+        <div class="banh-item">
+            <img src="BANHXEPHANQUOC.png">
+            <div class="banh-name-box">
+                <h3 class="banh-title">BÁNH XẾP NGĂN NẮP</h3>
+                <p class="banh-desc">Bánh xếp Hàn Quốc</p>
+                <p class="banh-price">35.000VNĐ</p>
+            </div>
+        </div>
+
+        <div class="banh-item">
+            <img src="TAKOYAKI.png">
+            <div class="banh-name-box">
+                <h3 class="banh-title">BẠCH TUỘC HÌNH CẦU</h3>
+                <p class="banh-desc">Bánh Takoyaki</p>
+                <p class="banh-price">50.000VNĐ</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PHẦN NƯỚC -->
+ <section id="nuoc" class="nuoc-section">
+
+    <div class="nuoc-navbar">
+        <span>Nước làm anh chill <span class="highlight">– Em làm anh yêu</span></span>
+    </div>
+
+    <div class="nuoc-grid">
+
+        <div class="nuoc-item">
+            <img src="hongtradau.png">
+            <div class="nuoc-name-box">
+                <h3 class="nuoc-title">HỒNG TRÀ DÂU CHUA NGỌT</h3>
+                <p class="nuoc-desc">Hồng trà dâu</p>
+                <p class="nuoc-price">28.000VNĐ</p>
+            </div>
+        </div>
+
+        <div class="nuoc-item">
+            <img src="nuocepcam.png">
+            <div class="nuoc-name-box">
+                <h3 class="nuoc-title">NƯỚC CAM "TỰ NGUYỆN"</h3>
+                <p class="nuoc-desc">Nước ép cam</p>
+                <p class="nuoc-price">27.000VNĐ</p>
+            </div>
+        </div>
+
+        <div class="nuoc-item">
+            <img src="nuocepthom.png">
+            <div class="nuoc-name-box">
+                <h3 class="nuoc-title">NƯỚC ÉP "THÚI"</h3>
+                <p class="nuoc-desc">Nước ép thơm</p>
+                <p class="nuoc-price">27.000VNĐ</p>
+            </div>
+        </div>
+
+        <div class="nuoc-item">
+            <img src="trachanh.png">
+            <div class="nuoc-name-box">
+                <h3 class="nuoc-title">TRÀ CHỜ ANH</h3>
+                <p class="nuoc-desc">Trà chanh</p>
+                <p class="nuoc-price">15.000VNĐ</p>
+            </div>
+        </div>
+
+        <div class="nuoc-item">
+            <img src="tradao.png">
+            <div class="nuoc-name-box">
+                <h3 class="nuoc-title">TRÀ ĐÀO TIÊN</h3>
+                <p class="nuoc-desc">Trà đào</p>
+                <p class="nuoc-price">28.000VNĐ</p>
+            </div>
+        </div>
+
+        <div class="nuoc-item">
+            <img src="traoihong.png">
+            <div class="nuoc-name-box">
+                <h3 class="nuoc-title">TRÀ ỔI MÀU HƯỜNG</h3>
+                <p class="nuoc-desc">Trà ổi hồng</p>
+                <p class="nuoc-price">28.000VNĐ</p>
+            </div>
+        </div>
+
+        <div class="nuoc-item">
+            <img src="trasua.png">
+            <div class="nuoc-name-box">
+                <h3 class="nuoc-title">SỮA TRỘN VỚI TRÀ</h3>
+                <p class="nuoc-desc">Trà sữa</p>
+                <p class="nuoc-price">25.000VNĐ</p>
+            </div>
+        </div>
+
+        <div class="nuoc-item">
+            <img src="trasuathaixanh.png">
+            <div class="nuoc-name-box">
+                <h3 class="nuoc-title">TRÀ TRỘN VỚI SỮA NHƯNG MÀU XANH</h3>
+                <p class="nuoc-desc">Trà sữa thái xanh</p>
+                <p class="nuoc-price">25.000VNĐ</p>
+            </div>
+        </div>
+
+        <div class="nuoc-item">
+            <img src="travai.png">
+            <div class="nuoc-name-box">
+                <h3 class="nuoc-title">TRÀ VẢI CẢ LUÔN</h3>
+                <p class="nuoc-desc">Trà vải</p>
+                <p class="nuoc-price">30.000VNĐ</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ĐÁNH GIÁ-->
+<section id="reviews">
+    <div class="review-title">Chia sẻ <span class="highlight">– Không chia tay</span></div>
+    <div class="review-wrapper">
+
+    <!-- NÚT TRÁI -->
+    <div class="arrow left" onclick="prevReview()">&#10094;</div>
+
+    <!-- NÚT PHẢI -->
+    <div class="arrow right" onclick="nextReview()">&#10095;</div>
+
+    <!-- KHUNG CHỨA SLIDE -->
+    <div class="review-container">
+        <div class="review-slide">
+
+            <!-- REVIEW 1 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <img src="avt1.jpg" class="review-avatar">
+                    <div class="review-info">
+                        <h3 class="review-name">Con ngạy mì kiên</h3>
+                        <div class="review-stars">★★★☆☆</div>
+                    </div>
+                </div>
+                <p class="review-text">Quán sạch sẽ, hơi nóng do nhân viên k chịu bật điều hòa, mở nhạc anh chai xay hai hơi khó chịu nhưng sau đó đã đổi. Mì cay ok, cấp 3 hơi cay quá so với quán khác, chất lượng hải sản tươi mới nhưng order mì bò hơi nhiều mỡ. Sẽ quay lại thêm lần nữa nếu quán cải thiện thêm các điểm trên. </p>
+            </div>
+
+            <!-- REVIEW 2 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <img src="avt2.jpg" class="review-avatar">
+                    <div class="review-info">
+                        <h3 class="review-name">Mày ki i mai lai</h3>
+                        <div class="review-stars">★★★★☆</div>
+                    </div>
+                </div>
+                <p class="review-text">Hôm mình đi là tối t4 hôm khai trương, quán rất đông nên take care mình hơi tệ, ngồi đợi tầm 10p mới có nhân viên ra để gọi món. Món lên nhanh, hình thức ok, đồ ăn khá tươi mới, quán hơi nóng vì đông người mong quán cải thiện. </p>
+            </div>
+
+            <!-- REVIEW 3 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <img src="avt10.jpg" class="review-avatar">
+                    <div class="review-info">
+                        <h3 class="review-name">ThichMayKi123</h3>
+                        <div class="review-stars">★★★★★</div>
+                    </div>
+                </div>
+                <p class="review-text">Đồ ăn đa dạng, giá khá rẻ mà đồ ăn khá tươi không bị bở. Các món khác trong menu như bánh bạch tuộc hay các món mì hàn ăn khá vừa miệng, sẽ quay lại nếu có thời gian.</p>
+            </div>
+
+            <!-- REVIEW 4 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <img src="avt5.jpg" class="review-avatar">
+                    <div class="review-info">
+                        <h3 class="review-name">MeoMayBe812</h3>
+                        <div class="review-stars">★★★☆☆</div>
+                    </div>
+                </div>
+                <p class="review-text">Ăn cũng được, không tệ nhưng cũng không quá nổi bật. Nước dùng hơi nhạt so với mình. Lần sau chắc mình sẽ thử cấp cay cao hơn xem sao.</p>
+            </div>
+
+            <!-- REVIEW 5 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <img src="avt4.jpg" class="review-avatar">
+                    <div class="review-info">
+                        <h3 class="review-name">mnijjk</h3>
+                        <div class="review-stars">★★★★★</div>
+                    </div>
+                </div>
+                <p class="review-text">Mì ở đây ăn ngon thiệt sự. Nước dùng thơm, cay kiểu bùng nổ vị giác xong sẽ có hậu vị ngọt chứ không phải cay nồng từ đầu tới cuối. Topping nhiều, ăn no tới chiều. Lúc bưng ra còn nóng hổi, nhìn phát muốn ăn liền. Nói chung là đáng tiền.</p>
+            </div>
+
+            <!-- REVIEW 6 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <img src="avt8.jpg" class="review-avatar">
+                    <div class="review-info">
+                        <h3 class="review-name">StayYoungBeautifulAndUnique</h3>
+                        <div class="review-stars">★★★★★</div>
+                    </div>
+                </div>
+                <p class="review-text">Mì cay ngon, hợp khẩu vị. Cay lên từ từ chứ không sốc. Chỉ hơi tiếc là mình phải đợi tầm 10 phút, còn lại thì tất cả mọi thứ dều khá ổn áp.</p>
+            </div>
+
+            <!-- REVIEW 7 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <img src="avt7.jpg" class="review-avatar">
+                    <div class="review-info">
+                        <h3 class="review-name">SixMaMeo</h3>
+                        <div class="review-stars">★★★★☆</div>
+                    </div>
+                </div>
+                <p class="review-text">Đồ ăn nói chung cũng ở mức khá ổn. Mỗi tội nước uống gọi kèm hơi đắt. Theo mình quán nên điều chỉnh lại để giảm giá nước nữa thì tuyệt vời. Sẽ quay lại sau để trải nghiệm những thay đổi.</p>
+            </div>
+
+            <!-- REVIEW 8 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <img src="avt9.jpg" class="review-avatar">
+                    <div class="review-info">
+                        <h3 class="review-name">ThichAnMiCay123@@</h3>
+                        <div class="review-stars">★★★★★</div>
+                    </div>
+                </div>
+                <p class="review-text">Túm lại chỉ có 1 câu thôi: MIKEY MÃI ĐỈNH!!! tui nghiện cái hương vị này mất rùi T.T.</p>
+            </div>
+
+            <!-- REVIEW 9 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <img src="avt6.jpg" class="review-avatar">
+                    <div class="review-info">
+                        <h3 class="review-name">ConNguoiKhoTinh</h3>
+                        <div class="review-stars">★★☆☆☆</div>
+                    </div>
+                </div>
+                <p class="review-text">Quán ra đồ ăn rất lâu nha. Tôi đã phải đợi hơn 20 phút mới có đồ. Không biết là do quán hay do hôm đó đông khách. Sẽ quay lại để kiểm chứng sự nghi ngờ này.</p>
+            </div>
+
+            <!-- REVIEW 10 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <img src="avt3.jpg" class="review-avatar">
+                    <div class="review-info">
+                        <h3 class="review-name">ChaiDepDo</h3>
+                        <div class="review-stars">★★★★☆</div>
+                    </div>
+                </div>
+                <p class="review-text">Quán này đồ ăn ngon nha. Nước cũng vậy nữa. Hơn nữa mình còn tia được mấy bé phục vụ xinh lắm=))</p>
+            </div>
+
+        </div>
+    </div>
+
+
+
+    
+        
+
+</section>
+
+<!--chức năng-->
+<!-- POPUP ĐẶT MÓN -->
+<div id="popup" class="popup hidden">
+
+    <div class="popup-content">
+        
+        <span class="popup-close" onclick="closePopup()">✖</span>
+
+        <h2 id="popup-title">Tên món</h2>
+
+        <div id="popup-options"><!-- JS sẽ load nội dung vào đây --></div>
+
+        <div class="popup-quantity">
+            <label>Số lượng:</label>
+            <input type="number" id="qty" min="1" value="1">
+        </div>
+
+        <button class="popup-add" onclick="addToCart()">Thêm vào giỏ hàng</button>
+
+    </div>
+
+</div>
+
+<!--pop-up-->
+<script>
+
+const popup = document.getElementById("popup");
+const popupTitle = document.getElementById("popup-title");
+const popupOptions = document.getElementById("popup-options");
+let currentType = "";
+let currentItem = "";
+
+// MỞ POPUP
+function openPopup(type, name) {
+    currentType = type;
+    currentItem = name;
+
+    popupTitle.innerText = name;
+
+    // TẠO NỘI DUNG THEO LOẠI
+    if (type === "mi") loadMiOptions();
+    if (type === "nuoc") loadNuocOptions();
+    if (type === "banh") loadBanhOptions();
+
+    popup.classList.remove("hidden");
+}
+
+// ĐÓNG POPUP
+function closePopup() {
+    popup.classList.add("hidden");
+}
+
+/*----------------------------------------------------------------
+   CÁC LOẠI MÓN
+----------------------------------------------------------------*/
+
+/*------------------------------------------
+    TÙY CHỌN CHO MÌ
+-------------------------------------------*/
+function loadMiOptions() {
+    popupOptions.innerHTML = `
+        <div class="option-group">
+            <p>Độ cay:</p>
+            <div class="dropdown" id="drop-cay">
+                <div class="dropdown-header" onclick="toggleDropdown('drop-cay')">
+                    Chọn độ cay
+                    <span>▼</span>
+                </div>
+                <div class="dropdown-list">
+                    ${[0,0.5,1,2,3,4,5,6,7].map(level => `
+                        <label class="dropdown-item">
+                            <input type="radio" name="cay" value="${level}">
+                            ${level}
+                        </label>
+                    `).join("")}
+                </div>
+            </div>
+        </div>
+
+        <div class="option-group">
+            <p>Ghi chú thêm:</p>
+            <textarea id="note" placeholder="không hành, ít hành,..."></textarea>
+        </div>
+    `;
+}
+
+/*------------------------------------------
+    TÙY CHỌN CHO NƯỚC
+-------------------------------------------*/
+function loadNuocOptions() {
+    popupOptions.innerHTML = `
+        <div class="option-group">
+            <p>Lượng đường:</p>
+            <div class="dropdown" id="drop-duong">
+                <div class="dropdown-header" onclick="toggleDropdown('drop-duong')">
+                    Chọn lượng đường
+                    <span>▼</span>
+                </div>
+                <div class="dropdown-list">
+                    ${["20%","50%","70%","100%"].map(p => `
+                        <label class="dropdown-item">
+                            <input type="radio" name="duong" value="${p}">
+                            ${p}
+                        </label>
+                    `).join("")}
+                </div>
+            </div>
+        </div>
+
+        <div class="option-group">
+            <p>Lượng đá:</p>
+            <div class="dropdown" id="drop-da">
+                <div class="dropdown-header" onclick="toggleDropdown('drop-da')">
+                    Chọn lượng đá
+                    <span>▼</span>
+                </div>
+                <div class="dropdown-list">
+                    ${["20%","50%","100%"].map(p => `
+                        <label class="dropdown-item">
+                            <input type="radio" name="da" value="${p}">
+                            ${p}
+                        </label>
+                    `).join("")}
+                </div>
+            </div>
+        </div>
+
+        <div class="option-group">
+            <p>Thêm topping:</p>
+            <div class="dropdown" id="drop-topping">
+                <div class="dropdown-header" onclick="toggleDropdown('drop-topping')">
+                    Chọn topping
+                    <span>▼</span>
+                </div>
+                <div class="dropdown-list">
+                    ${["Trân châu đen","Trân châu trắng","Hạt thủy tinh","Thạch dừa"].map(t => `
+                        <label class="dropdown-item">
+                            <input type="checkbox" name="topping" value="${t}">
+                            ${t}
+                        </label>
+                    `).join("")}
+                </div>
+            </div>
+        </div>
+    `;
+}
+
+/*------------------------------------------
+    TÙY CHỌN CHO BÁNH
+-------------------------------------------*/
+function loadBanhOptions() {
+    popupOptions.innerHTML = `
+        <div class="option-group">
+            <p>Lượng sốt:</p>
+            <div class="dropdown" id="drop-luong">
+                <div class="dropdown-header" onclick="toggleDropdown('drop-luong')">
+                    Chọn lượng sốt
+                    <span>▼</span>
+                </div>
+                <div class="dropdown-list">
+                    ${["Ít sốt","Bình thường"].map(p => `
+                        <label class="dropdown-item">
+                            <input type="radio" name="luong-sot" value="${p}">
+                            ${p}
+                        </label>
+                    `).join("")}
+                </div>
+            </div>
+        </div>
+
+        <div class="option-group">
+            <p>Sốt:</p>
+            <div class="dropdown" id="drop-sot">
+                <div class="dropdown-header" onclick="toggleDropdown('drop-sot')">
+                    Chọn cách rưới sốt
+                    <span>▼</span>
+                </div>
+                <div class="dropdown-list">
+                    ${["Tự rưới","Rưới sẵn"].map(p => `
+                        <label class="dropdown-item">
+                            <input type="radio" name="sot" value="${p}">
+                            ${p}
+                        </label>
+                    `).join("")}
+                </div>
+            </div>
+        </div>
+    `;
+}
+
+/*----------------------------------------------------------------
+    HÀM CHỌN LỰA
+----------------------------------------------------------------*/
+
+function selectOption(btn, key) {
+    btn.parentNode.querySelectorAll(".btn-option").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+}
+
+function selectMulti(btn, key) {
+    btn.classList.toggle("active");
+}
+
+
+/*----------------------------------------------------------------
+    THÊM GIỎ HÀNG
+----------------------------------------------------------------*/
+
+let cart = [];
+
+    function showAddedMessage(text = "Đã thêm vào giỏ hàng 💚", isWarning = false) {
+    const msg = document.getElementById("added-msg");
+    msg.innerText = text;
+
+    msg.style.background = isWarning ? "#ff4d4d" : "#28a745";
+
+    msg.classList.add("show");
+    setTimeout(() => msg.classList.remove("show"), 1500);
+}
+
+function addToCart() {
+    const quantity = document.getElementById("qty").value || 1;
+    const note = document.getElementById("note") ? document.getElementById("note").value : "";
+    showAddedMessage();
+
+    let options = {};
+
+    // LẤY TOÀN BỘ CÁC OPTION ĐƯỢC CHỌN
+    // LẤY RADIO
+document.querySelectorAll("#popup-options input[type='radio']:checked")
+    .forEach(r => {
+        options[r.name] = [r.value]; // radio chọn 1 nên lưu 1 phần tử
+    });
+
+// LẤY CHECKBOX
+document.querySelectorAll("#popup-options input[type='checkbox']:checked")
+    .forEach(cb => {
+        if (!options[cb.name]) options[cb.name] = [];
+        options[cb.name].push(cb.value);
+    });
+
+
+    // LƯU VÀO GIỎ
+    cart.push({
+        type: currentType,
+        name: currentItem,
+        quantity: quantity,
+        note: note,
+        options: options,
+    });
+
+    updateCartUI();
+    closePopup();
+}
+
+// CẬP NHẬT GIAO DIỆN GIỎ HÀNG
+function updateCartUI() {
+    const cartBox = document.getElementById("cart-items");
+    cartBox.innerHTML = "";
+
+    cart.forEach((item, index) => {
+
+    let optionHTML = "";
+
+const vietKey = {
+    cay: "Độ cay",
+    duong: "Lượng đường",
+    da: "Lượng đá",
+    topping: "Topping",
+    "luong-sot": "Lượng sốt",
+    sot: "Cách rưới sốt"
+};
+
+if (item.options && Object.keys(item.options).length > 0) {
+    optionHTML = Object.keys(item.options)
+        .map(key => {
+            let viet = vietKey[key] || key;  // đổi sang tiếng Việt
+            return `<p><b>${viet}:</b> ${item.options[key].join(", ")}</p>`;
+        })
+        .join("");
+}
+
+    cartBox.innerHTML += `
+        <div class="cart-item">
+            <h3>${item.name} × ${item.quantity}</h3>
+
+            ${optionHTML}
+
+            ${item.note ? `<p><b>Ghi chú:</b> ${item.note}</p>` : ""}
+
+            <button onclick="removeItem(${index})" class="remove-btn">Xóa</button>
+        </div>
+    `;
+});
+
+}
+
+function updateCheckoutUI() {
+    const box = document.getElementById("checkout-items");
+    const totalDisplay = document.getElementById("checkout-total-price");
+
+    if (!box) return; // tránh lỗi khi chưa mở checkout
+
+    let total = 0;
+    box.innerHTML = "";
+
+    cart.forEach(item => {
+        // lấy giá từ UI
+        let priceText = document.querySelector(`.mi-title:contains("${item.name}") + .mi-price`) ||
+                        document.querySelector(`.nuoc-title:contains("${item.name}") + .nuoc-price`) ||
+                        document.querySelector(`.banh-title:contains("${item.name}") + .banh-price`);
+
+        let price = 0;
+        if (priceText) {
+            price = Number(priceText.innerText.replace(/[^\d]/g, ""));
+        }
+
+        total += price * item.quantity;
+
+        box.innerHTML += `
+            <p><b>${item.name}</b> × ${item.quantity} — ${price.toLocaleString()}đ</p>
+        `;
+    });
+
+    totalDisplay.innerText = total.toLocaleString() + " VNĐ";
+}
+
+
+function removeItem(i) {
+    cart.splice(i, 1);
+    updateCartUI();
+}
+
+function openCart() {
+    document.getElementById("cart-popup").classList.remove("hidden");
+}
+
+function closeCart() {
+    document.getElementById("cart-popup").classList.add("hidden");
+}
+
+// GÁN SỰ KIỆN CLICK TỰ ĐỘNG CHO 3 LOẠI MÓN
+</script>
+
+<script>
+document.querySelectorAll(".mi-item").forEach(item => {
+    item.addEventListener("click", () => {
+        const name = item.querySelector(".mi-title").innerText;
+        openPopup("mi", name);
+    });
+});
+
+// --- NƯỚC ---
+document.querySelectorAll(".nuoc-item").forEach(item => {
+    item.addEventListener("click", () => {
+        const name = item.querySelector(".nuoc-title").innerText;
+        openPopup("nuoc", name);
+    });
+});
+
+// --- BÁNH ---
+document.querySelectorAll(".banh-item").forEach(item => {
+    item.addEventListener("click", () => {
+        const name = item.querySelector(".banh-title").innerText;
+        openPopup("banh", name);
+    });
+});
+
+// --- HOT ---
+document.querySelectorAll(".hot-item-click").forEach(item => {
+    item.addEventListener("click", () => {
+        const name = item.dataset.name;
+        const type = item.dataset.type;
+        openPopup(type, name);
+    });
+});
+
+</script>
+
+<script>
+function toggleDropdown(id) {
+    document.getElementById(id).classList.toggle("open");
+}
+
+// Bấm ra ngoài để đóng dropdown
+document.addEventListener("click", function(e) {
+    document.querySelectorAll(".dropdown").forEach(d => {
+        if (!d.contains(e.target)) d.classList.remove("open");
+    });
+});
+</script>
+
+<!-- GIỎ HÀNG -->
+<div id="cart-popup" class="cart-popup hidden">
+    <div class="cart-content">
+        <span class="cart-close" onclick="closeCart()">✖</span>
+
+        <h2>Giỏ hàng của bạn</h2>
+
+        <div id="cart-items"></div>
+
+        <div class="cart-footer">
+            <button class="cart-confirm" onclick="confirmOrder()">Xác nhận đơn hàng</button>
+        </div>
+
+    </div>
+</div>
+
+<script>
+// MỞ – ĐÓNG GIỎ HÀNG
+function openCart() {
+    updateCartUI();   // dùng UI mới có tiếng Việt
+    document.getElementById("cart-popup").classList.remove("hidden");
+}
+
+
+function closeCart() {
+    document.getElementById("cart-popup").classList.add("hidden");
+}
+
+// NÚT XÁC NHẬN ĐƠN HÀNG
+
+
+</script>
+
+
+<!-- SECTION THANH TOÁN -->
+<section id="checkout" class="checkout-section hidden">
+
+    <h2 class="checkout-title">Thông tin đặt hàng</h2>
+
+    <div class="checkout-container">
+
+        <!-- BÊN TRÁI – DANH SÁCH SẢN PHẨM -->
+        <div class="checkout-summary">
+            <h3>Đơn hàng của bạn</h3>
+            <div id="checkout-items"></div>
+
+            <h3 class="checkout-total">
+                Tổng cộng: <span id="checkout-total-price">0 VNĐ</span>
+            </h3>
+
+            
+
+        </div>
+
+        <!-- BÊN PHẢI – FORM NHẬP THÔNG TIN -->
+        <div class="checkout-box">
+
+            <label>Họ và tên:</label>
+            <input type="text" id="cus-name" placeholder="Nhập họ tên">
+
+            <label>Số điện thoại:</label>
+            <input type="text" id="cus-phone" maxlength="10"
+                   placeholder="Số điện thoại"
+                   oninput="this.value = this.value.replace(/[^0-9]/g,'').slice(0,10)">
+
+            <label>Địa chỉ:</label>
+            <textarea id="cus-address" placeholder="Nhập địa chỉ"></textarea>
+
+            <button class="cart-confirm" onclick="submitOrder()">Hoàn tất đặt hàng</button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script>
+    function confirmOrder() {
+    // Nếu giỏ hàng trống → báo lỗi
+    if (cart.length === 0) {
+        showNotify("Vui lòng chọn món bạn nhé 🥰", true);
+        return;
+    }
+
+    // Nếu có món → hiện phần thanh toán
+    const checkout = document.getElementById("checkout");
+    checkout.classList.remove("hidden");
+
+    // Cuộn xuống mượt
+    checkout.scrollIntoView({ behavior: "smooth" });
+
+    // Đóng giỏ hàng
+    closeCart();
+
+    // 🔥 Cập nhật danh sách món bên trái
+    loadOrderSummary();
+}
+</script>
+
+<script>
+    function loadOrderSummary() {
+    const box = document.getElementById("checkout-items");
+    const totalDisplay = document.getElementById("checkout-total-price");
+
+    box.innerHTML = "";
+    let total = 0;
+
+    cart.forEach(item => {
+        // TÌM GIÁ
+        
+        let priceElement =
+            [...document.querySelectorAll(".mi-name-box, .banh-name-box, .nuoc-name-box")]
+                .find(div => div.querySelector("h3").innerText.trim() === item.name);
+
+        let price = 0;
+        if (priceElement) {
+            let priceText = priceElement.querySelector("p:last-child").innerText;
+            price = Number(priceText.replace(/[^\d]/g, ""));
+        }
+
+        total += price * item.quantity;
+
+        box.innerHTML += `
+            <p><b>${item.name}</b> × ${item.quantity} — ${price.toLocaleString()}đ</p>
+        `;
+    });
+
+    totalDisplay.innerText = total.toLocaleString() + " VNĐ";
+}
+</script>
+
+<script>
+    function showError(message) {
+    const pop = document.getElementById("error-popup");
+    const text = document.getElementById("error-text");
+
+    text.innerText = message;
+
+    pop.classList.remove("hidden");
+    pop.classList.add("show");
+
+    setTimeout(() => {
+        pop.classList.remove("show");
+        setTimeout(() => pop.classList.add("hidden"), 300);
+    }, 3000);
+}
+</script>
+
+<script>
+function submitOrder() {
+    const name = document.getElementById("cus-name").value.trim();
+    const phone = document.getElementById("cus-phone").value.trim();
+    const address = document.getElementById("cus-address").value.trim();
+
+    if (!name || !phone || !address || phone.length !== 10) {
+        showError("Bạn vui lòng nhập đủ thông tin 😘");
+        return;
+    }
+
+    showSuccess();
+}
+
+</script>
+
+<div id="success-popup" class="success-popup hidden">
+    <div class="success-box">
+        <span class="close-success" onclick="closeSuccess()">✖</span>
+        <h2>🎉 Đặt Hàng Thành Công!</h2>
+        <p>Cảm ơn bạn đã mua hàng 💖</p>
+    </div>
+</div>
+
+<!-- THÔNG BÁO LỖI GIỮA MÀN HÌNH -->
+<div id="error-popup" class="error-popup hidden">
+    <div class="error-box">
+        <p id="error-text"></p>
+    </div>
+</div>
+
+
+<script>
+   // Thông báo nhỏ
+function showNotify(message, isWarning = false) {
+    const box = document.getElementById("notify");
+
+    box.innerText = message;
+    box.style.background = isWarning ? "#ff4d4d" : "#28a745";
+    box.classList.remove("hidden");
+
+    setTimeout(() => box.classList.add("show"), 10);
+    setTimeout(() => {
+        box.classList.add("hidden");
+    }, 3000);
+}
+
+</script>
+
+<script>
+function showSuccess() {
+    // Hiện popup thành công
+    document.getElementById("success-popup").classList.remove("hidden");
+}
+
+function closeSuccess() {
+    document.getElementById("success-popup").classList.add("hidden");
+
+    // XÓA GIỎ HÀNG KHI KHÁCH NHẤN DẤU X
+    cart = [];
+    updateCartUI();
+
+    // Ẩn mục thanh toán
+    document.getElementById("checkout").classList.add("hidden");
+}
+
+</script>
+
+
+<script>
+
+// Popup thành công
+function showSuccess() {
+    document.getElementById("success-popup").classList.remove("hidden");
+}
+
+
+
+    // Xóa giỏ
+    cart = [];
+    updateCartUI();
+
+    // Ẩn phần đặt hàng
+    document.getElementById("checkout").classList.add("hidden");
+
+
+
+
+// Ấn Hoàn tất đơn hàng
+
+</script>
+
+<!--mũi tên-->
+<script>
+let index = 0;
+
+// LẤY ĐÚNG THEO LAYOUT MỚI
+const slide = document.querySelector("#reviews .review-slide");
+const reviews = document.querySelectorAll("#reviews .review-card");
+const total = reviews.length;
+
+// Hiển thị slide
+function showSlide() {
+    slide.style.transform = `translateX(-${index * 100}%)`;
+}
+
+// Next
+function nextReview() {
+    index = (index + 1) % total;
+    showSlide();
+}
+
+// Previous
+function prevReview() {
+    index = (index - 1 + total) % total;
+    showSlide();
+}
+
+// TỰ ĐỘNG CHUYỂN SAU 5 GIÂY{
+setInterval(nextReview, 5000);
+
+</script>
+
+</body>
+
+
+</html>
